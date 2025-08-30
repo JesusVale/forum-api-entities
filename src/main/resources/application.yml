@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: Forum Api Entities
+  datasource:
+    url: jdbc:mysql://localhost:3306/forum_db
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: forumdb_user
+    password: forumdbpassword
